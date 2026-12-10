@@ -2,33 +2,33 @@
   "districts": {
     "nauryzbay": {
       "name": "Наурызбайский",
-      "pm2_5": 15.8,
-      "pm10": 16.9,
-      "no2": 24.9,
-      "aqi": 40,
-      "measured_at": "2026-12-10T06:00",
+      "pm2_5": 29.0,
+      "pm10": 30.4,
+      "no2": 34.5,
+      "aqi": 48,
+      "measured_at": "2026-12-10T08:00",
       "stale": false
     },
     "almaly": {
       "name": "Алмалинский",
-      "pm2_5": 15.8,
-      "pm10": 16.9,
-      "no2": 24.9,
-      "aqi": 40,
-      "measured_at": "2026-12-10T06:00",
+      "pm2_5": 29.0,
+      "pm10": 30.4,
+      "no2": 34.5,
+      "aqi": 48,
+      "measured_at": "2026-12-10T08:00",
       "stale": false
     },
     "turksib": {
       "name": "Турксибский",
-      "pm2_5": 15.8,
-      "pm10": 16.9,
-      "no2": 24.9,
-      "aqi": 40,
-      "measured_at": "2026-12-10T06:00",
+      "pm2_5": 29.0,
+      "pm10": 30.4,
+      "no2": 34.5,
+      "aqi": 48,
+      "measured_at": "2026-12-10T08:00",
       "stale": false
     }
   },
-  "updated_at": "2026-12-10T01:14:36.661969+00:00",
+  "updated_at": "2026-12-10T03:32:28.483487+00:00",
   "source": {
     "name": "Open-Meteo Air Quality (модельные данные, не станция)",
     "url": "https://open-meteo.com/en/docs/air-quality-api"
